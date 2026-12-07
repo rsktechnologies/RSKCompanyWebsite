@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
 
+export const dynamic = "force-static";
+
 const pages = [
   { path: "/", priority: 1 },
   { path: "/services/", priority: 0.9 },
