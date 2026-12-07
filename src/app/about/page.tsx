@@ -1,5 +1,4 @@
 ﻿/* eslint-disable react/no-unescaped-entities */
-import type { Metadata } from "next";
 import Link from "next/link";
 import {
   Award, Briefcase, Globe, Smile, Target, Zap, Shield, TrendingUp,
@@ -9,11 +8,14 @@ import { Reveal } from "@/components/motion/Reveal";
 import { siteConfig } from "@/config/site";
 import { TeamCard } from "@/components/team/TeamCard";
 import { PageHeroVisual } from "@/components/layout/PageHeroVisual";
+import { createPageMetadata } from "@/config/metadata";
 
-export const metadata: Metadata = {
-  title: "About | RSK Technologies Group",
-  description: `Mission, story, and team behind ${siteConfig.name}.`,
-};
+export const metadata = createPageMetadata({
+  title: "About",
+  description:
+    "Meet RSK Technologies Group, a Kampala-based technology company building web and mobile apps, AI systems, and business software for clients in Uganda, Africa, and beyond.",
+  path: "/about/",
+});
 
 const stats = [
   { value: "50+", label: "Projects Delivered", icon: Briefcase },

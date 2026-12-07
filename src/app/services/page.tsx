@@ -1,5 +1,4 @@
 ﻿/* eslint-disable react/no-unescaped-entities */
-import type { Metadata } from "next";
 import Link from "next/link";
 import {
   Star,
@@ -14,14 +13,16 @@ import {
   TrendingUp,
 } from "lucide-react";
 import { Reveal } from "@/components/motion/Reveal";
-import { siteConfig } from "@/config/site";
 import { ServiceCard } from "@/components/services/serviceCard";
 import { PageHeroVisual } from "@/components/layout/PageHeroVisual";
+import { createPageMetadata } from "@/config/metadata";
 
-export const metadata: Metadata = {
-  title: "Services | RSK Technologies Group",
-  description: `Technology services offered by ${siteConfig.name}.`,
-};
+export const metadata = createPageMetadata({
+  title: "Technology Services",
+  description:
+    "Explore web and mobile app development, MVP delivery, cloud and DevOps, cybersecurity, and UI/UX design from RSK Technologies Group in Uganda.",
+  path: "/services/",
+});
 
 // iconName is a plain string and safe to pass from Server to Client Component
 const services = [

@@ -1,0 +1,29 @@
+# RSK Technologies Group
+
+> RSK Technologies Group is a Kampala, Uganda-based technology company delivering digital products and software services for businesses in Uganda, across Africa, and worldwide.
+
+## Company
+
+- Legal name: RSK Technologies Group-SMC LTD
+- Website: https://rsktech.net/
+- Location: Kampala, Uganda
+- Email: rsktechgroup@gmail.com
+- Phone: +256 702 189 990
+
+## Services
+
+- [Web and mobile development](https://rsktech.net/services/): Responsive websites, web applications, and mobile apps.
+- [MVP and startup acceleration](https://rsktech.net/services/): Product discovery, prototyping, and iterative launches.
+- [Cloud and DevOps](https://rsktech.net/services/): Cloud infrastructure, CI/CD, and monitoring.
+- [Cybersecurity](https://rsktech.net/services/): Security audits, penetration testing, and product hardening.
+- [UI/UX design](https://rsktech.net/services/): User research, design systems, and prototypes.
+
+## Selected work
+
+- [Portfolio](https://rsktech.net/portfolio/): Lending, production and inventory, dental clinic, and school management software projects.
+
+## More information
+
+- [About RSK Technologies Group](https://rsktech.net/about/)
+- [Contact](https://rsktech.net/contact/)
+- [Sitemap](https://rsktech.net/sitemap.xml)

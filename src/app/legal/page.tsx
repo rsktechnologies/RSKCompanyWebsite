@@ -1,16 +1,17 @@
-﻿import type { Metadata } from "next";
 import Link from "next/link";
 import {
   Scale, ShieldCheck, Eye, FileText, Cookie, Mail, ChevronRight,
 } from "lucide-react";
 import { Reveal } from "@/components/motion/Reveal";
-import { siteConfig } from "@/config/site";
 import { PageHeroVisual } from "@/components/layout/PageHeroVisual";
+import { createPageMetadata } from "@/config/metadata";
 
-export const metadata: Metadata = {
-  title: "Legal | RSK Technologies Group",
-  description: `Privacy policy, terms of service, and legal information for ${siteConfig.name}.`,
-};
+export const metadata = createPageMetadata({
+  title: "Legal",
+  description:
+    "Read the privacy policy, terms of service, and legal information for RSK Technologies Group.",
+  path: "/legal/",
+});
 
 const sections = [
   {

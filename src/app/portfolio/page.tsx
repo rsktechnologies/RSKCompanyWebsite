@@ -1,16 +1,17 @@
 ﻿/* eslint-disable react/no-unescaped-entities */
-import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { Reveal } from "@/components/motion/Reveal";
-import { siteConfig } from "@/config/site";
 import { ArrowRight, ExternalLink, Play } from "lucide-react";
 import { PageHeroVisual } from "@/components/layout/PageHeroVisual";
+import { createPageMetadata } from "@/config/metadata";
 
-export const metadata: Metadata = {
-  title: "Portfolio | RSK Technologies Group",
-  description: `Projects and case studies from ${siteConfig.name}.`,
-};
+export const metadata = createPageMetadata({
+  title: "Our Work",
+  description:
+    "Explore software projects by RSK Technologies Group, including lending, production and inventory, dental clinic, and school management systems.",
+  path: "/portfolio/",
+});
 
 const projects = [
   {

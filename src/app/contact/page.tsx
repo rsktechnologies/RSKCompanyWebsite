@@ -1,5 +1,4 @@
 ﻿/* eslint-disable react/no-unescaped-entities */
-import type { Metadata } from "next";
 import Link from "next/link";
 import React from "react";
 import {
@@ -11,14 +10,16 @@ import {
   ChevronRight,
 } from "lucide-react";
 import { Reveal } from "@/components/motion/Reveal";
-import { siteConfig } from "@/config/site";
 import { ContactForm } from "@/components/contact/ContactForm";
 import { PageHeroVisual } from "@/components/layout/PageHeroVisual";
+import { createPageMetadata } from "@/config/metadata";
 
-export const metadata: Metadata = {
-  title: "Contact | RSK Technologies Group",
-  description: `Get in touch with ${siteConfig.name}.`,
-};
+export const metadata = createPageMetadata({
+  title: "Contact",
+  description:
+    "Contact RSK Technologies Group in Kampala, Uganda to discuss web development, mobile apps, cloud and DevOps, cybersecurity, or custom software.",
+  path: "/contact/",
+});
 
 // â”€â”€â”€ Social icons â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
