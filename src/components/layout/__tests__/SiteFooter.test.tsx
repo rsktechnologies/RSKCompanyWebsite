@@ -1,6 +1,7 @@
 import { render } from '@testing-library/react'
 import { screen } from '@testing-library/dom'
 import { SiteFooter } from '@/components/layout/SiteFooter'
+import { siteConfig } from '@/config/site'
 
 // Mock Next.js Link
 jest.mock('next/link', () => ({
@@ -18,7 +19,7 @@ describe('SiteFooter', () => {
 
   it('renders company description', () => {
     render(<SiteFooter />)
-    expect(screen.getByText(/We design, build, and operate modern digital products/)).toBeInTheDocument()
+    expect(screen.getByText(siteConfig.description, { exact: false })).toBeInTheDocument()
   })
 
   it('renders social media links', () => {
@@ -46,7 +47,9 @@ describe('SiteFooter', () => {
 
   it('renders copyright notice', () => {
     render(<SiteFooter />)
-    expect(screen.getByText(/© 2026 RSK TECHNOLOGIES GROUP/)).toBeInTheDocument()
+    expect(
+      screen.getByText(`Copyright ${new Date().getFullYear()} ${siteConfig.name}. All rights reserved.`)
+    ).toBeInTheDocument()
   })
 
   it('renders legal links', () => {
